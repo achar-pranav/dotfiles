@@ -1,0 +1,38 @@
+# Alacritty Configuration
+
+[window]
+padding = { x = 12, y = 12 }
+dynamic_padding = true
+opacity = 0.95
+blur = true
+decorations = "None"
+
+[font]
+normal = { family = "FantasqueSansM Nerd Font Mono", style = "Regular" }
+bold = { family = "FantasqueSansM Nerd Font Mono", style = "Bold" }
+italic = { family = "FantasqueSansM Nerd Font Mono", style = "Italic" }
+size = 12.0
+
+[colors.primary]
+background = "#000000" # Pure AMOLED Black
+foreground = "#e2e8f0" # Cool bright silver-white (Yin)
+
+[colors.normal]
+black = "#1a1a1a"   # Dark charcoal (Yang)
+red = "#ff416c"     # Electric red/pink
+green = "#00f2fe"   # Neon Cyan (Lightning Blue)
+yellow = "#e2e8f0"  # Silver White
+blue = "#00c6ff"    # Electric Ice Blue
+magenta = "#7f00ff" # Lightning Purple
+cyan = "#0072ff"    # Deep Electric Blue
+white = "#e2e8f0"   # Crisp White
+
+[colors.bright]
+black = "#404040"
+red = "#ff4b2b"
+green = "#4facfe"   # Bright sky lightning blue
+yellow = "#ffffff"  # Pure white
+blue = "#00dbde"    # Bright cyan
+magenta = "#e100ff" # Hot magenta
+cyan = "#0052d4"    # Intense electric blue
+white = "#ffffff"
